@@ -29,7 +29,7 @@ int run(const std::string& filename, const bool part2 = false) {
     for (auto i = 1uz; i < szmap; ++i)
       for (auto y = 0uz; y < szmap - i; ++y)
         for (auto x = 0uz; x < szmap - i; ++x)
-          for (auto j = 0uz; j < i && j < y + i && j < x + i; ++j)
+          for (auto j = 0uz; j < i; ++j)
             if (map.at(y).at(x + j) == '#' && map.at(y + j).at(x + i) == '#' && map.at(y + i - j).at(x) == '#' &&
                 map.at(y + i).at(x + i - j) == '#')
               ++n;
